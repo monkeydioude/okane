@@ -11,14 +11,68 @@ import (
 )
 
 func main() {
-	// A = P(1 + r/n)^nt
-	//
-	// A = montant final
-	// P = capital de départ
-	// r = taux d'intérêt
-	// n = nombre d'applications de l'intérêt par période
-	// t = nombre de périodes écoulées
-	// C = contribution par periode
+	// English
+	// See README.md for a description of the variables below
+
+	// Mandarin Chinese (简体中文)
+	// 请参阅 README.md 以获取下面变量的说明
+
+	// Hindi (हिन्दी)
+	// नीचे दिए गए वेरिएबल्स के विवरण के लिए README.md देखें
+
+	// Spanish (Español)
+	// Consulte README.md para una descripción de las variables a continuación
+
+	// French (Français)
+	// Voir README.md pour une description des variables ci-dessous
+
+	// Arabic (العربية)
+	// راجع README.md للحصول على وصف للمتغيرات أدناه
+
+	// Bengali (বাংলা)
+	// নিচের ভেরিয়েবলগুলির বর্ণনার জন্য README.md দেখুন
+
+	// Portuguese (Português)
+	// Veja README.md para uma descrição das variáveis abaixo
+
+	// Russian (Русский)
+	// См. README.md для описания приведённых ниже переменных
+
+	// Urdu (اردو)
+	// نیچے دیے گئے ویری ایبلز کی وضاحت کے لیے README.md دیکھیں
+
+	// Indonesian (Bahasa Indonesia)
+	// Lihat README.md untuk deskripsi variabel di bawah ini
+
+	// German (Deutsch)
+	// Siehe README.md für eine Beschreibung der untenstehenden Variablen
+
+	// Japanese (日本語)
+	// 変数の説明については README.md を参照してください
+
+	// Swahili (Kiswahili)
+	// Tazama README.md kwa maelezo ya vigezo vilivyo hapa chini
+
+	// Marathi (मराठी)
+	// खालील चलांचे वर्णनासाठी README.md पहा
+
+	// Telugu (తెలుగు)
+	// కింద ఉన్న వేరియబుల్స్ వివరణ కోసం README.md చూడండి
+
+	// Turkish (Türkçe)
+	// Aşağıdaki değişkenlerin açıklaması için README.md dosyasına bakın
+
+	// Tamil (தமிழ்)
+	// கீழே உள்ள மாறிகளின் விளக்கத்திற்காக README.md ஐப் பார்க்கவும்
+
+	// Italian (Italiano)
+	// Vedi README.md per una descrizione delle variabili sottostanti
+
+	// Korean (한국어)
+	// 아래 변수들의 설명은 README.md를 참조하세요
+
+	// Vietnamese (Tiếng Việt)
+	// Xem README.md để biết mô tả về các biến dưới đây
 
 	var (
 		P    float64 = 2000
@@ -27,7 +81,6 @@ func main() {
 		maxT int     = 1
 		C    float64 = 2000
 	)
-	// t := 12
 
 	p := plot.New()
 
